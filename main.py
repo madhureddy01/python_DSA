@@ -50,6 +50,7 @@
 # s="string"
 # len(l)
 # len(s)
+
 # 4 pillars of oops
 # encapsulation
 # abstraction
@@ -57,6 +58,7 @@
 # polymorphisam
 #class and object
 #static typing and dynamic typing
+
 # x=10
 # x="data science"
 # print(x) 

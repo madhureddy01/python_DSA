@@ -32,7 +32,7 @@
 #         return self.__balance*0.05
 
 #Inheritence
-polymorphism
+#polymorphism
 class Animal:
     print("Animal Sound")
 class Dog(Animal):
